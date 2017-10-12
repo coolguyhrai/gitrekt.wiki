@@ -56,7 +56,7 @@
   </tr>
   <tr>
     <td>Precondition</td>
-    <td>User is authenticated, and user has created a habit previously</td>
+    <td>User is authenticated.<br> User has created a habit previously</td>
   </tr>
   <tr>
     <td>Postcondition</td>
@@ -78,7 +78,7 @@
 <table>
   <tr>
     <th>Use case name</th>
-    <th></th>
+    <th>ViewHabitTypeDetails</th>
   </tr>
   <tr>
     <td>Participating Actors</td>
@@ -86,33 +86,65 @@
   </tr>
   <tr>
     <td>Goals</td>
-    <td></td>
+    <td>User views the details about a specific habit type</td>
   </tr>
   <tr>
     <td>Trigger</td>
-    <td></td>
+    <td>User selects a habit from the list of habits</td>
   </tr>
   <tr>
     <td>Precondition</td>
-    <td></td>
+    <td>User is authenticated, and user has created a habit previously</td>
   </tr>
   <tr>
     <td>Postcondition</td>
-    <td></td>
+    <td>User views the details of the habit type</td>
   </tr>
   <tr>
     <td>Basic flow</td>
     <td><ol>
-  <li></li>
-  <li></li>
-  <li></li>
-  <li></li>
-  <li></li>
-  <li></li>
+  <li>User selects the View Habits button</li>
+  <li>User selects a habit in the list</li>
+  <li>App displays the habit details</li>
     </ol> </td>
   </tr>
 </table>
 
+
+
+<table>
+  <tr>
+    <th>Use case name</th>
+    <th>ViewHabitsForToday</th>
+  </tr>
+  <tr>
+    <td>Participating Actors</td>
+    <td>User (primary)</td>
+  </tr>
+  <tr>
+    <td>Goals</td>
+    <td>User views the habits for the current day</td>
+  </tr>
+  <tr>
+    <td>Trigger</td>
+    <td>Uses authenticates/opens the app</td>
+  </tr>
+  <tr>
+    <td>Precondition</td>
+    <td>User is authenticated</td>
+  </tr>
+  <tr>
+    <td>Postcondition</td>
+    <td>User views the habit events he or she has for today</td>
+  </tr>
+  <tr>
+    <td>Basic flow</td>
+    <td><ol>
+  <li>User logs into the app</li>
+  <li>User views the habit events for the day on the main screen</li>
+    </ol></td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -151,3 +183,43 @@
     </ol> </td>
   </tr>
 </table>
+
+<table>
+  <tr>
+    <th>Use case name</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Participating Actors</td>
+    <td>User (primary)</td>
+  </tr>
+  <tr>
+    <td>Goals</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Trigger</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Precondition</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Postcondition</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Basic flow</td>
+    <td><ol>
+  <li></li>
+  <li></li>
+  <li></li>
+  <li></li>
+  <li></li>
+  <li></li>
+    </ol> </td>
+  </tr>
+</table>
+
+
