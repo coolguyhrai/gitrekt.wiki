@@ -32,7 +32,14 @@
   <li>Press the request follow button </li>
   <li>System prompts the other participant that this User wishes to follow them </li>
     </ol> </td>
-  </tr>
+  <tr>
+<tr>
+<td>Exception 1</td>
+    <td><ol>
+<li>User does not wish for the other participant to follow them
+<li>User declines the other participant follow request
+  <ol></td>
+ <tr>
 </table>
 <br>
 <table>
