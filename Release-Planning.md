@@ -1,6 +1,6 @@
 # General To do
-- [] Top level task
-- [] Subtask 1
+- [ ] Top level task
+- [ ] Subtask 1
 - [ ] Subtask 2
 - [ ] Subtask 
 
