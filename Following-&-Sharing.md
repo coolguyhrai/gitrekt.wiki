@@ -71,3 +71,36 @@
   </tr>
 </table>
 <br>
+<table>
+  <tr>
+    <th>Use case name</th>
+    <th>ViewFriendsActivity  </th>
+  </tr>
+  <tr>
+    <td>Participating Actors</td>
+    <td>User (primary), participant </td>
+  </tr>
+  <tr>
+    <td>Goals</td>
+    <td>For the User to view as a list the habit statuses of the Users they are granted to follow, ordered by participant identifier then habit title  </td>
+  </tr>
+  <tr>
+    <td>Trigger</td>
+    <td>Click ViewFriendsActivity button   </td>
+  </tr>
+  <tr>
+    <td>Precondition</td>
+    <td>To be able to view friends activity which will display the habit statuses of the participants the User was granted permission to follow they must actually have participants who have accepted or granted them permission to follow    </td>
+  </tr>
+  <tr>
+    <td>Postcondition</td>
+    <td>the habit statuses of the participants the User is granted to follow are displayed, ordered by participant identifier then habit title.    </td>
+  </tr>
+  <tr>
+    <td>Basic flow</td>
+    <td><ol>
+  <li>Click the ViewFriendsActivity button     </li>
+  <li>The user is able to scroll view as a list the habit statuses of the participants they follow    </li>
+    </ol> </td>
+  </tr>
+</table>
