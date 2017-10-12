@@ -184,10 +184,11 @@
   </tr>
 </table>
 
+
 <table>
   <tr>
     <th>Use case name</th>
-    <th></th>
+    <th>AddNewHabitEvent</th>
   </tr>
   <tr>
     <td>Participating Actors</td>
@@ -195,31 +196,104 @@
   </tr>
   <tr>
     <td>Goals</td>
-    <td></td>
+    <td>User adds a new habit event for the current day</td>
   </tr>
   <tr>
     <td>Trigger</td>
-    <td></td>
+    <td>User has a habit scheduled for the current day</td>
   </tr>
   <tr>
     <td>Precondition</td>
-    <td></td>
+    <td>User is authenticated. <br>User has created a habit previously.<br>User has a habit scheduled for the current day</td>
   </tr>
   <tr>
     <td>Postcondition</td>
-    <td></td>
+    <td>On success, the new habit event is added to History</td>
   </tr>
   <tr>
     <td>Basic flow</td>
     <td><ol>
-  <li></li>
-  <li></li>
-  <li></li>
-  <li></li>
-  <li></li>
-  <li></li>
+  <li>User selects a habit scheduled for today</li>
+  <li>User enters an comment (optional)</li>
+  <li>User attaches a photograph (optional)</li>
+  <li>User attaches current location to habit event (optional)</li>
+  <li>User taps Done! button</li>
+    </ol></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Use case name</th>
+    <th>DeleteHabitEvent</th>
+  </tr>
+  <tr>
+    <td>Participating Actors</td>
+    <td>User (primary)</td>
+  </tr>
+  <tr>
+    <td>Goals</td>
+    <td>User deletes a specific habit event</td>
+  </tr>
+  <tr>
+    <td>Trigger</td>
+    <td>User selects a habit event from the History</td>
+  </tr>
+  <tr>
+    <td>Precondition</td>
+    <td>User is authenticated.<br> User has created a habit event previously</td>
+  </tr>
+  <tr>
+    <td>Postcondition</td>
+    <td>On success, the habit event is deleted from the History</td>
+  </tr>
+  <tr>
+    <td>Basic flow</td>
+    <td><ol>
+  <li>User selects the History button</li>
+  <li>User selects a habit event in the list</li>
+  <li>App displays the habit event details</li>
+  <li>User selects Delete Event button</li>
     </ol> </td>
   </tr>
 </table>
+
+
+
+<table>
+  <tr>
+    <th>Use case name</th>
+    <th>ViewHabitEventDetails</th>
+  </tr>
+  <tr>
+    <td>Participating Actors</td>
+    <td>User (primary)</td>
+  </tr>
+  <tr>
+    <td>Goals</td>
+    <td>User views the details about a specific habit event</td>
+  </tr>
+  <tr>
+    <td>Trigger</td>
+    <td>User selects a habit event from the History</td>
+  </tr>
+  <tr>
+    <td>Precondition</td>
+    <td>User is authenticated.<br>User has created a habit event previously</td>
+  </tr>
+  <tr>
+    <td>Postcondition</td>
+    <td>User views the details of the habit event</td>
+  </tr>
+  <tr>
+    <td>Basic flow</td>
+    <td><ol>
+  <li>User selects the History button</li>
+  <li>User selects a habit event in the list</li>
+  <li>App displays the habit event details</li>
+    </ol> </td>
+  </tr>
+</table>
+
 
 
