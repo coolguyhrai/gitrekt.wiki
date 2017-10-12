@@ -63,9 +63,13 @@ Geolocation and Maps
 
 - [ ] US 06.04.01: As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
 
-- [ ] Offline Behavior: US 07.01.01: As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
+Offline Behavior:
 
-- [ ] "Wow" FactorNon-trivial requirement(s) of your choice that fit with the app, on approval from your TA. An example could be collecting kudos or badges from other participants. Another example could be partnering for certain habits, like "play tennis".
+- [ ] US 07.01.01: As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
+
+"Wow" FactorNon-trivial
+
+- [ ] requirement(s) of your choice that fit with the app, on approval from your TA. An example could be collecting kudos or badges from other participants. Another example could be partnering for certain habits, like "play tennis".
 
 # To do before project 4
 Habits
