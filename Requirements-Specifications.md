@@ -1,4 +1,4 @@
-1.1 
+<h1>1.1 </h1>
 Use case name               AddNewHabitType
 Participating Actors        User (primary)
 Goals                       User adds a new type of habit
