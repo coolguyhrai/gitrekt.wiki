@@ -8,6 +8,7 @@ Requirement Specs
 * [Habit](https://github.com/CMPUT301F17T14/gitrekt/wiki/Habits-&-Habit-Events)
 * [Following & Sharing](https://github.com/CMPUT301F17T14/gitrekt/wiki/Following-&-Sharing)
 * [Profile](https://github.com/CMPUT301F17T14/gitrekt/wiki/Profile)
+* [Release Planning](https://github.com/CMPUT301F17T14/gitrekt/wiki/Release-Planning)
 
 Glossary 
 * [Glossary](https://github.com/CMPUT301F17T14/gitrekt/wiki/Glossary)
