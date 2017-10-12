@@ -6,3 +6,4 @@
 
 Requirement Specs
 * [Habit](https://github.com/CMPUT301F17T14/gitrekt/wiki/Requirements-Specifications)
+* [Following & Sharing](https://github.com/CMPUT301F17T14/gitrekt/wiki/Following-&-Sharing)
