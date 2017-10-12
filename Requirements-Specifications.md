@@ -25,6 +25,11 @@
   </tr>
   <tr>
     <td>Basic flow</td>
-    <td>User selects the View Habits button<br>User selects a habit in the list<br>App displays the habit details<br>User selects Delete Habit button</td>
+    <td><ol>
+  <li>User selects the View Habits button</li>
+  <li>User selects a habit in the list</li>
+  <li>App displays the habit details</li>
+  <li>User selects Delete Habit button</li>
+    </ol> </td>
   </tr>
 </table>
