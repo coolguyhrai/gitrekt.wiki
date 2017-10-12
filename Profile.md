@@ -177,7 +177,11 @@
   </tr>
 </table>
 <br>
+<table>
 
-<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://www.lucidchart.com/documents/embeddedchart/20fef590-38d2-4aa2-90e3-2dc9c5f77829" id="AmXEJ3Zj0vqx"></iframe></div>
+<a href="https://www.lucidchart.com/documents/embeddedchart/20fef590-38d2-4aa2-90e3-2dc9c5f77829">here</a> 
+
+
+</table
 
 
