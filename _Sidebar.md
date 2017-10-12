@@ -1,0 +1,8 @@
+**Wiki**
+
+* [Home](https://github.com/CMPUT301F17T14/gitrekt/wiki)
+
+**Project**
+
+Requirement Specs
+* [Habit](https://github.com/CMPUT301F17T14/gitrekt/wiki/Requirements-Specifications)
