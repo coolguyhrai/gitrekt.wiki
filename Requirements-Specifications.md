@@ -33,3 +33,42 @@
     </ol> </td>
   </tr>
 </table>
+
+
+<table>
+  <tr>
+    <th>Use case name</th>
+    <th>AddNewHabitType</th>
+  </tr>
+  <tr>
+    <td>Participating Actors</td>
+    <td>User (primary)</td>
+  </tr>
+  <tr>
+    <td>Goals</td>
+    <td>User adds a new habit type</td>
+  </tr>
+  <tr>
+    <td>Trigger</td>
+    <td>User selects the Create a Habit button</td>
+  </tr>
+  <tr>
+    <td>Precondition</td>
+    <td>User is authenticated</td>
+  </tr>
+  <tr>
+    <td>Postcondition</td>
+    <td>On success, the new habit type is added to the list of habits</td>
+  </tr>
+  <tr>
+    <td>Basic flow</td>
+    <td><ol>
+  <li>User selects Create a Habit button</li>
+  <li>User enters habit name </li>
+  <li>User enters a reason for the habit</li>
+  <li>User selects the start date for the habit</li>
+  <li>User selects the occurrence for the habit</li>
+  <li>User selects Create Habit button</li>
+    </ol> </td>
+  </tr>
+</table>
