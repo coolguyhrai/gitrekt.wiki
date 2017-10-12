@@ -34,3 +34,40 @@
     </ol> </td>
   </tr>
 </table>
+<br>
+<table>
+  <tr>
+    <th>Use case name</th>
+    <th>acceptFollow </th>
+  </tr>
+  <tr>
+    <td>Participating Actors</td>
+    <td>User (primary), participant </td>
+  </tr>
+  <tr>
+    <td>Goals</td>
+    <td>For User to accept the participant follow request  </td>
+  </tr>
+  <tr>
+    <td>Trigger</td>
+    <td>Prompt to User which says participant has requested User to allow them to follow the User  </td>
+  </tr>
+  <tr>
+    <td>Precondition</td>
+    <td>Participant wishes to follow the User and the User wishes to accept  </td>
+  </tr>
+  <tr>
+    <td>Postcondition</td>
+    <td>On success, User accepts and the other User is granted permission to follow the User    </td>
+  </tr>
+  <tr>
+    <td>Basic flow</td>
+    <td><ol>
+  <li>User is prompted that another participant wishes to add them   </li>
+  <li>They are given the choice on whether to accept or decline  </li>
+  <li>User accepts the other participant follow request  </li>
+  <li>System prompts the other participant that the User has granted them permission </li>
+    </ol> </td>
+  </tr>
+</table>
+<br>
