@@ -57,8 +57,7 @@ US 06.02.01
   </tr>
   <tr>
     <td>Precondition</td>
-    <td>User is authenticated</td>
-    <td>User has habit events that have locations</td>
+    <td>User is authenticated<br>User has habit events that have locations</td>
   </tr>
   <tr>
     <td>Postcondition</td>
@@ -97,8 +96,7 @@ US 06.03.01
   </tr>
   <tr>
     <td>Precondition</td>
-    <td>User is authenticated</td>
-    <td>User has friends that have recent habit events.</td>
+    <td>User is authenticated<br>User has friends that have recent habit events.</td>
   </tr>
   <tr>
     <td>Postcondition</td>
@@ -134,19 +132,14 @@ US 06.04.01
   </tr>
   <tr>
     <td>Trigger</td>
-    <td>User clicks "Hightlight Event" on "Create Habit" page before clicking create event.</td>
-    <td>User clicks "Hightlight the event of their friends that are within 5km.</td>
+    <td>User clicks "Hightlight Event" on "Create Habit" page before clicking create event.<br>User clicks "Hightlight the event of their friends that are within 5km.</td>
   </tr>
   <tr>
     <td>Precondition</td>
-    <td>User is authenticated</td>
-    <td>User has friends that have habit events, that are within 5km.</td>
-    <td>User creates habit events.</td>
+    <td>User is authenticated<br>User has friends that have habit events, that are within 5km.<br>User creates habit events.</td>
   </tr>
   <tr>
-    <td>Postcondition</td>
-    <td>User has their habit events highlighted.</td>
-    <td>User has the habit event of their friends highlighted.</td>
+    <td>Postcondition<br>User has their habit events highlighted.<br>User has the habit event of their friends highlighted.</td>
   </tr>
   <tr>
     <td>Basic flow</td>
@@ -156,6 +149,8 @@ US 06.04.01
   <li>User clicks "Highlight" button</li>
   <li>User clicks create event</li>
     </ol> </td>
+  </tr>
+  <tr>
     <td>Basic flow 2</td>
     <td><ol>
   <li>User logs into the app</li>
