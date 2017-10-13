@@ -1,7 +1,8 @@
 <table>
+  <th>US 03.01.01</th>
   <tr>
     <th>Use case name</th>
-    <th> Login </th>
+    <th> LoginToUserProfile </th>
   </tr>
   <tr>
     <td>Participating Actors</td>
@@ -34,14 +35,35 @@
  </ol>
  </td>
   </tr>
+  <tr>
+    <td>Exception 1</td>
+    <td><ol>
+    <li>User name does not exist in system</li>
+    </ol></td>
+  </tr>
+  <tr>
+    <td>Exception 2</td>
+    <td><ol>
+    <li> The user is presented with a message telling them to enter a correct username.</li>
+    <ol><td>
+  </tr>
+  <tr>
+    <td>Exception 3</td>
+    <td><ol>
+    <li> Network request/response fails</li>
+    <li> Failure message shown to user</li>
+    <li> User can select the login button again</li>
+    </ol></td>
+  </tr>
 </table>
 
 <br>
 
 <table>
+  <th>US 03.02.01</th>
   <tr>
     <th>Use case name</th>
-    <th> Sign up </th>
+    <th> SignUpUserProfile </th>
   </tr>
   <tr>
     <td>Participating Actors</td>
@@ -57,7 +79,7 @@
   </tr>
   <tr>
     <td>Precondition</td>
-    <td> User enters all information necessary for creation of a new account </td>
+    <td> User enters all information necessary for creation of a new account/User has not logged into the app </td>
   </tr>
   <tr>
     <td>Postcondition</td>
@@ -66,15 +88,44 @@
   <tr>
     <td>Basic flow</td>
     <td><ol>
-  <li>User is given requirements needed to create an account   </li>
+  <li>User selects sign up option </li>
+  <li>User is given requirements needed to create an account  </li>
   <li>System stores and creates user account in database </li>
   <li>User is granted access to the application t</li>
     </ol> </td>
   </tr>
+
+  <tr>
+    <td>Exception 1</td>
+    <td><ol>
+    <li> User name is already in use</li>
+    </ol></td>
+  </tr>
+ <tr>
+    <td>Exception 2</td>
+    <td><ol>
+    <li> The user is presented with a message telling them to choose another user name</li>
+    <li> Username is blank</li>
+    <li> User is presented with error message telling them to enter username</li>
+    </ol></td> 
+ </tr>
+  <tr>
+    <td>Exception 3</td>
+    <td><ol>
+    <li>  Network request/response fails</li>
+    <li> Failure message shown to user</li>
+    <li> User can select the sign up button again</li>
+    </ol></td>
+  </tr>
+
+
+
+
 </table>
 <br>
 
 <table>
+  <th>US 03.03.01</th>
   <tr>
     <th>Use case name</th>
     <th> Logout </th>
@@ -111,6 +162,7 @@
 <br>
 
 <table>
+  <th>US 03.04.01</th>
   <tr>
     <th>Use case name</th>
     <th> Forgot password </th>
@@ -147,6 +199,7 @@
 <br>
 
 <table>
+  <th>US 03.05.01</th>
   <tr>
     <th>Use case name</th>
     <th> Profile </th>
