@@ -10,6 +10,7 @@ Requirement Specs
 * [Following & Sharing](https://github.com/CMPUT301F17T14/gitrekt/wiki/Following-&-Sharing)
 * [Profile](https://github.com/CMPUT301F17T14/gitrekt/wiki/Profile)
 * [HabitHistory](https://github.com/CMPUT301F17T14/gitrekt/wiki/Habit-History)
+* [Geolocation and Maps](https://github.com/CMPUT301F17T14/gitrekt/wiki/Geolocation-and-Maps)
 
 Mockup & Storyboard
 * [Mockup](https://github.com/CMPUT301F17T14/gitrekt/wiki/Mockup)
