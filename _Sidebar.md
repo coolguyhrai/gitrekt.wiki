@@ -21,3 +21,6 @@ Release Planning
 
 Glossary
 * [Glossary](https://github.com/CMPUT301F17T14/gitrekt/wiki/Glossary)
+
+License
+* [MIT License](https://github.com/CMPUT301F17T14/gitrekt/blob/master/LICENSE)
