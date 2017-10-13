@@ -10,6 +10,10 @@ Requirement Specs
 * [Profile](https://github.com/CMPUT301F17T14/gitrekt/wiki/Profile)
 * [HabitHistory](https://github.com/CMPUT301F17T14/gitrekt/wiki/Habit-History)
 
+Mockup & Storyboard
+* [Mockup](https://github.com/CMPUT301F17T14/gitrekt/wiki/Mockup)
+* [Storyboard](https://github.com/CMPUT301F17T14/gitrekt/wiki/Storyboard)
+
 Release Planning
 * [Release Planning](https://github.com/CMPUT301F17T14/gitrekt/wiki/Release-Planning)
 
