@@ -1,5 +1,5 @@
 <table>
-  <th>US 03.01.01</th>
+  <th>UC 03.01.01</th>
   <tr>
     <th>Use case name</th>
     <th> LoginToUserProfile </th>
@@ -60,7 +60,7 @@
 <br>
 
 <table>
-  <th>US 03.02.01</th>
+  <th>UC 03.02.01</th>
   <tr>
     <th>Use case name</th>
     <th> SignUpUserProfile </th>
@@ -125,7 +125,7 @@
 <br>
 
 <table>
-  <th>US 03.03.01</th>
+  <th>UC 03.03.01</th>
   <tr>
     <th>Use case name</th>
     <th> LogoutOfUserProfile </th>
@@ -162,7 +162,7 @@
 <br>
 
 <table>
-  <th>US 03.04.01</th>
+  <th>UC 03.04.01</th>
   <tr>
     <th>Use case name</th>
     <th> Forgot password </th>
@@ -199,7 +199,7 @@
 <br>
 
 <table>
-  <th>US 03.05.01</th>
+  <th>UC 03.05.01</th>
   <tr>
     <th>Use case name</th>
     <th> ViewaAndEditUserProfile </th>
