@@ -110,5 +110,11 @@
   <li>Click the ViewFriendsActivity button     </li>
   <li>The user is able to scroll view as a list the habit statuses of the participants they follow    </li>
     </ol> </td>
-  </tr>
+  <td>Exception 1</td>
+    <td><ol>
+<li>User has no other participants who've granted them permission to follow
+<li>User's ViewFriendsActivity page shows they have no one they are following
+  <ol></td>
+ <tr>
+<tr>
 </table>
