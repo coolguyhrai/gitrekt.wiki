@@ -1,4 +1,4 @@
-
+US 01.01.01
 <table>
   <tr>
     <th>Use case name</th>
@@ -36,7 +36,82 @@
     </ol> </td>
   </tr>
 </table>
-<br>
+
+US 01.02.01
+<table>
+  <tr>
+    <th>Use case name</th>
+    <th>ViewHabitTypeDetails</th>
+  </tr>
+  <tr>
+    <td>Participating Actors</td>
+    <td>User (primary)</td>
+  </tr>
+  <tr>
+    <td>Goals</td>
+    <td>User views the details about a specific habit type</td>
+  </tr>
+  <tr>
+    <td>Trigger</td>
+    <td>User selects a habit from the list of habits</td>
+  </tr>
+  <tr>
+    <td>Precondition</td>
+    <td>User is authenticated, and user has created a habit previously</td>
+  </tr>
+  <tr>
+    <td>Postcondition</td>
+    <td>User views the details of the habit type</td>
+  </tr>
+  <tr>
+    <td>Basic flow</td>
+    <td><ol>
+  <li>User selects the View Habits button</li>
+  <li>User selects a habit in the list</li>
+  <li>App displays the habit details</li>
+    </ol> </td>
+  </tr>
+</table>
+
+US 01.03.01
+<table>
+  <tr>
+    <th>Use case name</th>
+    <th>EditHabitTypeDetails</th>
+  </tr>
+  <tr>
+    <td>Participating Actors</td>
+    <td>User (primary)</td>
+  </tr>
+  <tr>
+    <td>Goals</td>
+    <td>User edits the details about a specific habit type</td>
+  </tr>
+  <tr>
+    <td>Trigger</td>
+    <td>User selects a habit from the list of habits</td>
+  </tr>
+  <tr>
+    <td>Precondition</td>
+    <td>User is authenticated.<br>User has created a habit previously</td>
+  </tr>
+  <tr>
+    <td>Postcondition</td>
+    <td>User has changed the details of the habit type</td>
+  </tr>
+  <tr>
+    <td>Basic flow</td>
+    <td><ol>
+  <li>User selects the View Habits button</li>
+  <li>User selects a habit in the list</li>
+  <li>App displays the habit details</li>
+  <li>User selects the detail to be changed</li>
+    </ol> </td>
+  </tr>
+</table>
+
+
+US 01.04.01
 <table>
   <tr>
     <th>Use case name</th>
@@ -73,42 +148,6 @@
   </tr>
 </table>
 
-
-
-<table>
-  <tr>
-    <th>Use case name</th>
-    <th>ViewHabitTypeDetails</th>
-  </tr>
-  <tr>
-    <td>Participating Actors</td>
-    <td>User (primary)</td>
-  </tr>
-  <tr>
-    <td>Goals</td>
-    <td>User views the details about a specific habit type</td>
-  </tr>
-  <tr>
-    <td>Trigger</td>
-    <td>User selects a habit from the list of habits</td>
-  </tr>
-  <tr>
-    <td>Precondition</td>
-    <td>User is authenticated, and user has created a habit previously</td>
-  </tr>
-  <tr>
-    <td>Postcondition</td>
-    <td>User views the details of the habit type</td>
-  </tr>
-  <tr>
-    <td>Basic flow</td>
-    <td><ol>
-  <li>User selects the View Habits button</li>
-  <li>User selects a habit in the list</li>
-  <li>App displays the habit details</li>
-    </ol> </td>
-  </tr>
-</table>
 
 
 
