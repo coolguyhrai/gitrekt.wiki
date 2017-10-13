@@ -102,7 +102,7 @@
   <tr>
     <td>Basic flow</td>
     <td><ol>
-  <li>User selects logout button  </li>
+  <li>User selects logout button </li>
   <li>System saves account information and habit activities</li>
   <li>User is successfully logged out of account/application </li>
     </ol> </td>
@@ -133,12 +133,14 @@
   </tr>
   <tr>
     <td>Postcondition</td>
-    <td>On success,  </td>
+    <td>On success, the user is able to reset the password </td>
   </tr>
   <tr>
     <td>Basic flow</td>
     <td><ol>
-  <li></li>
+  <li>User enters security question answer(s)</li>
+  <li>Reenters and set new password</li>
+  <li>System, saves updated password in database</li>
     </ol> </td>
   </tr>
 </table>
@@ -159,29 +161,32 @@
   </tr>
   <tr>
     <td>Trigger</td>
-    <td>  </td>
+    <td>User selects any button related to profile settings</td>
   </tr>
   <tr>
     <td>Precondition</td>
-    <td>/td>
+    <td></td>
   </tr>
   <tr>
     <td>Postcondition</td>
-    <td>  </td>
+    <td></td>
   </tr>
   <tr>
     <td>Basic flow</td>
     <td><ol>
-  <li> </li>
+    <li> </li>
     </ol> </td>
   </tr>
 </table>
 <br>
+
+
 <table>
-
-<a href="https://www.lucidchart.com/documents/embeddedchart/20fef590-38d2-4aa2-90e3-2dc9c5f77829">here</a> 
-
-
+<tr>
+<td> Sample user case diagram for profile </td>
+<td><a href="https://www.lucidchart.com/documents/embeddedchart/20fef590-38d2-4aa2-90e3-2dc9c5f77829">User Case: Profile</a>
+</td>
+</tr>
 </table
 
 
