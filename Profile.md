@@ -128,7 +128,7 @@
   <th>US 03.03.01</th>
   <tr>
     <th>Use case name</th>
-    <th> Logout </th>
+    <th> LogoutOfUserProfile </th>
   </tr>
   <tr>
     <td>Participating Actors</td>
@@ -202,7 +202,7 @@
   <th>US 03.05.01</th>
   <tr>
     <th>Use case name</th>
-    <th> Profile </th>
+    <th> ViewaAndEditUserProfile </th>
   </tr>
   <tr>
     <td>Participating Actors</td>
