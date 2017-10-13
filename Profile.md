@@ -45,7 +45,7 @@
     <td>Exception 2</td>
     <td><ol>
     <li> The user is presented with a message telling them to enter a correct username </li>
-    <ol><td>
+    </ol></td>
   </tr>
   <tr>
     <td>Exception 3</td>
