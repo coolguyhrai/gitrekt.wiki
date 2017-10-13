@@ -18,7 +18,7 @@ US 06.01.01
   </tr>
   <tr>
     <td>Precondition</td>
-    <td>User is authenticated</td>
+    <td>User is authenticated<td>
     <td>User creates an event</td>
   </tr>
   <tr>
