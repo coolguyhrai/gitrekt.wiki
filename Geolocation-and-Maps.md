@@ -139,7 +139,8 @@ US 06.04.01
     <td>User is authenticated<br>User has friends that have habit events, that are within 5km.<br>User creates habit events.</td>
   </tr>
   <tr>
-    <td>Postcondition<br>User has their habit events highlighted.<br>User has the habit event of their friends highlighted.</td>
+    <td>Postcondition</td>
+    <td>User has their habit events highlighted.<br>User has the habit event of their friends highlighted.</td>
   </tr>
   <tr>
     <td>Basic flow</td>
