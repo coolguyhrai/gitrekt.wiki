@@ -40,6 +40,7 @@
 <li>User declines the other participant follow request
   <ol></td>
  <tr>
+<tr>
 </table>
 <br>
 <table>
