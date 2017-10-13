@@ -165,16 +165,18 @@
   </tr>
   <tr>
     <td>Precondition</td>
-    <td></td>
+    <td>User, must have preexisting account. </td>
   </tr>
   <tr>
     <td>Postcondition</td>
-    <td></td>
+    <td>On success, user is able to navigate, edit and customize profile settings.</td>
   </tr>
   <tr>
     <td>Basic flow</td>
     <td><ol>
-    <li> </li>
+    <li>User must have an already created account</li>
+    <li>User can access any button within the application related to profile. </li>
+    <li>User is able to navigate application, edit and customize profile settings. </li>
     </ol> </td>
   </tr>
 </table>
