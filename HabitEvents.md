@@ -37,7 +37,7 @@ US 02.01.01
   </tr>
 </table>
 
-UC 02.02.03
+UC 02.02.01
 <table>
   <tr>
     <th>Use case name</th>
