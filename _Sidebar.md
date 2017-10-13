@@ -5,7 +5,7 @@
 **Project**
 
 Requirement Specs
-* [Habit](https://github.com/CMPUT301F17T14/gitrekt/wiki/Habits-&-Habit-Events)
+* [Habit Types](https://github.com/CMPUT301F17T14/gitrekt/wiki/HabitTypes)
 * [Habit Events](https://github.com/CMPUT301F17T14/gitrekt/wiki/HabitEvents)
 * [Following & Sharing](https://github.com/CMPUT301F17T14/gitrekt/wiki/Following-&-Sharing)
 * [Profile](https://github.com/CMPUT301F17T14/gitrekt/wiki/Profile)
