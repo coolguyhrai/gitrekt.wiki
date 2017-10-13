@@ -1,4 +1,4 @@
-US 04.01.01
+UC 04.01.01
 <table>
   <tr>
     <th>Use case name</th>
@@ -36,7 +36,7 @@ US 04.01.01
 
 
 
-US 04.02.01
+UC 04.02.01
 <table>
   <tr>
     <th>Use case name</th>
@@ -75,7 +75,7 @@ US 04.02.01
 
 
 
-US 04.03.01
+UC 04.03.01
 <table>
   <tr>
     <th>Use case name</th>
