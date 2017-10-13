@@ -1,4 +1,5 @@
 # General To do
+-----------------------------
 
 ## Habits
 - [ ] US 01.01.01: As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
@@ -72,7 +73,9 @@
 
 - [ ] requirement(s) of your choice that fit with the app, on approval from your TA. An example could be collecting kudos or badges from other participants. Another example could be partnering for certain habits, like "play tennis".
 
+-----------------------------
 # To do before project 4
+-----------------------------
 
 ## Habits
 - [ ] US 01.01.01: As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
