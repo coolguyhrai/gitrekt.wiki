@@ -24,3 +24,6 @@ Glossary
 
 License
 * [MIT License](https://github.com/CMPUT301F17T14/gitrekt/blob/master/LICENSE)
+
+UML 
+* Class Diagrams 
