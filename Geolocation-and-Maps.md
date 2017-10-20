@@ -1,4 +1,4 @@
-US 06.01.01
+UC 06.01.01
 <table>
   <tr>
     <th>Use case name</th>
@@ -37,7 +37,7 @@ US 06.01.01
 
 
 
-US 06.02.01
+UC 06.02.01
 <table>
   <tr>
     <th>Use case name</th>
@@ -76,7 +76,7 @@ US 06.02.01
 
 
 
-US 06.03.01
+UC 06.03.01
 <table>
   <tr>
     <th>Use case name</th>
@@ -116,7 +116,7 @@ US 06.03.01
 
 
 
-US 06.04.01
+UC 06.04.01
 <table>
   <tr>
     <th>Use case name</th>
