@@ -1,5 +1,5 @@
 UC 05.01.01
-
+<br>
 <table>
   <tr>
     <th>Use case name</th>
@@ -42,8 +42,12 @@ UC 05.01.01
   <ol></td>
  <tr>
 <tr>
-</table>
 <br>
+<tr>
+<td>User Stories Addressed</td>
+ <td> US 05.01.01 </td>
+  </tr>
+</table>
 UC 05.02.01
 
 <table>
@@ -80,8 +84,14 @@ UC 05.02.01
   <li>System prompts the other participant that the User has granted them permission </li>
     </ol> </td>
   </tr>
+<tr>
+<td>User Stories Addressed</td>
+ <td> US 05.02.01 </td>
+  </tr>
 </table>
 <br>
+<br>
+
 UC 05.03.01
 
 <table>
@@ -124,4 +134,8 @@ UC 05.03.01
   <ol></td>
  <tr>
 <tr>
+</tr>
+<td>User Stories Addressed</td>
+ <td> US 05.03.01 </td>
+  </tr>
 </table>
