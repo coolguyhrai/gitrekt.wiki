@@ -59,6 +59,10 @@
   <td> User Story Addressed </td>
   <td> US 03.01.01 </td>
   </tr>
+ </tr>
+<td>Online/Offline Behaviour</td>
+<td> Online/Offline capabilities available. </td>
+</tr>
 </table>
 <br>
 
@@ -98,6 +102,10 @@
   </tr>
   <td> User Story Addressed </td>
   <td> US 03.01.01 </td>
+  </tr>
+<td>Online/Offline Behaviour</td>
+<td> Online/Offline capabilities available. </td>
+</tr>
 </table>
 <br>
 
