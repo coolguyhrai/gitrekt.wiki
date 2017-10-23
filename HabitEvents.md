@@ -35,6 +35,15 @@ UC 02.01.01
   <li>User taps Save Event button</li>
     </ol></td>
   </tr>
+  <td>User Stories Addressed</td>
+    <td><ul>
+  <li>US 02.01.01</li>
+  <li>US 02.02.01</li>
+  <li>US 02.03.01</li>
+  <li>US 02.07.01</li>
+  <li>US 06.01.01</li>
+    </ul></td>
+  </tr>
 </table>
 
 UC 02.02.01
@@ -71,10 +80,58 @@ UC 02.02.01
   <li>App displays the habit event details</li>
     </ol> </td>
   </tr>
+  <td>User Stories Addressed</td>
+    <td><ul>
+  <li>US 02.04.01</li>
+    </ul></td>
+  </tr>
 </table>
 
 
 UC 02.03.01
+<table>
+  <tr>
+    <th>Use case name</th>
+    <th>EditHabitEventDetails</th>
+  </tr>
+  <tr>
+    <td>Participating Actors</td>
+    <td>User (primary)</td>
+  </tr>
+  <tr>
+    <td>Goals</td>
+    <td>User edits details of a specific habit event</td>
+  </tr>
+  <tr>
+    <td>Trigger</td>
+    <td>User selects a habit event from the History</td>
+  </tr>
+  <tr>
+    <td>Precondition</td>
+    <td>User is authenticated.<br> User has created a habit event previously</td>
+  </tr>
+  <tr>
+    <td>Postcondition</td>
+    <td>On success, the habit event details are changed</td>
+  </tr>
+  <tr>
+    <td>Basic flow</td>
+    <td><ol>
+  <li>User selects the History button</li>
+  <li>User selects a habit event in the list</li>
+  <li>App displays the habit event details</li>
+  <li>User edits the Habit Event details</li>
+    </ol> </td>
+  </tr>
+  <td>User Stories Addressed</td>
+    <td><ul>
+  <li>US 02.05.01</li>
+    </ul></td>
+  </tr>
+</table>
+
+
+UC 02.04.01
 <table>
   <tr>
     <th>Use case name</th>
@@ -108,6 +165,11 @@ UC 02.03.01
   <li>App displays the habit event details</li>
   <li>User selects Delete Event button</li>
     </ol> </td>
+  </tr>
+  <td>User Stories Addressed</td>
+    <td><ul>
+  <li>US 02.06.01</li>
+    </ul></td>
   </tr>
 </table>
 
