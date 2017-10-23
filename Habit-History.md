@@ -40,6 +40,14 @@ UC 04.01.01
   <li>App displays a history of habit events in reverse chronological order.</li>
     </ol> </td>
   </tr>
+ <tr>
+    <td>User Stories Addressed</td>
+    <td><ol>
+  <li>User logs into the app</li>
+  <li>User selects history button</li>
+  <li>App displays a history of habit events in reverse chronological order.</li>
+    </ol> </td>
+  </tr>
 </table>
 
 
