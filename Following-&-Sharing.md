@@ -115,7 +115,7 @@ UC 05.03.01
   </tr>
   <tr>
     <td>Trigger</td>
-    <td>Click ViewFriendsActivity button   </td>
+    <td>Select ViewFriendsActivity button   </td>
   </tr>
   <tr>
     <td>Precondition</td>
@@ -128,7 +128,7 @@ UC 05.03.01
   <tr>
     <td>Basic flow</td>
     <td><ol>
-  <li>Click the ViewFriendsActivity button     </li>
+  <li>Select the ViewFriendsActivity button     </li>
   <li>The user is able to scroll view as a list the habit statuses of the participants they follow    </li>
     </ol> </td>
 <tr>
