@@ -61,7 +61,7 @@
   </tr>
  </tr>
 <td>Online/Offline Behaviour</td>
-<td> Online/Offline capabilities available. </td>
+<td> Login available whether user is online or offline. </td>
 </tr>
 </table>
 <br>
@@ -104,7 +104,7 @@
   <td> US 03.01.01 </td>
   <tr>
   <td>Online/Offline Behaviour</td>
-  <td> Online/Offline capabilities available. </td>
+  <td> Logout is available whether user is online or offline. </td>
   </tr>
 </table>
 <br>
