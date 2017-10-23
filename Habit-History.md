@@ -35,17 +35,13 @@ UC 04.01.01
  <tr>
     <td>User Stories Addressed</td>
     <td><ol>
-  <li>User logs into the app</li>
-  <li>User selects history button</li>
-  <li>App displays a history of habit events in reverse chronological order.</li>
+  <li>US 01.01.01</li>
     </ol> </td>
   </tr>
  <tr>
-    <td>User Stories Addressed</td>
+    <td>Online/Offline behaviour</td>
     <td><ol>
-  <li>User logs into the app</li>
-  <li>User selects history button</li>
-  <li>App displays a history of habit events in reverse chronological order.</li>
+  <li>Offline and online capabilities available. User will be able to see his/her habit history</li>
     </ol> </td>
   </tr>
 </table>
@@ -90,17 +86,13 @@ UC 04.02.01
   <tr>
     <td>User Stories Addressed</td>
     <td><ol>
-  <li>User logs into the app</li>
-  <li>User selects history button</li>
-  <li>App displays a history of habit events in reverse chronological order.</li>
+  <li>US 01.01.01</li>
     </ol> </td>
   </tr>
  <tr>
-    <td>User Stories Addressed</td>
+    <td>Online/Offline behavior</td>
     <td><ol>
-  <li>User logs into the app</li>
-  <li>User selects history button</li>
-  <li>App displays a history of habit events in reverse chronological order.</li>
+  <li>Offline and online capabilities available. User will be able to see his/her filtered habit history</li>
     </ol> </td>
   </tr>
 
@@ -147,17 +139,13 @@ UC 04.03.01
  <tr>
     <td>User Stories Addressed</td>
     <td><ol>
-  <li>User logs into the app</li>
-  <li>User selects history button</li>
-  <li>App displays a history of habit events in reverse chronological order.</li>
+  <li>US 01.01.01</li>
     </ol> </td>
   </tr>
  <tr>
-    <td>User Stories Addressed</td>
+    <td>Online/Offline behaviour</td>
     <td><ol>
-  <li>User logs into the app</li>
-  <li>User selects history button</li>
-  <li>App displays a history of habit events in reverse chronological order.</li>
+  <li>Offline and online capabilities available. User will be able to see his/her filtered comments in their habit history</li>
     </ol> </td>
   </tr>
 
