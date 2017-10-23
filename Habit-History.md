@@ -145,7 +145,7 @@ UC 04.03.01
  <tr>
     <td>Online/Offline behaviour</td>
     <td><ol>
-  <li>Offline and online capabilities available. User will be able to see his/her filtered comments in their habit history</li>
+  <li>Offline and online capabilities available.</li>
     </ol> </td>
   </tr>
 
