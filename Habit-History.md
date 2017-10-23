@@ -34,15 +34,15 @@ UC 04.01.01
   </tr>
  <tr>
     <td>User Stories Addressed</td>
-    <td><ol>
-  <li>US 01.01.01</li>
-    </ol> </td>
+    <td>
+  US 01.01.01
+     </td>
   </tr>
  <tr>
     <td>Online/Offline behaviour</td>
-    <td><ol>
-  <li>Offline and online capabilities available. User will be able to see his/her habit history</li>
-    </ol> </td>
+    <td>
+  Offline and online capabilities available. User will be able to see his/her habit history</li>
+     </td>
   </tr>
 </table>
 
@@ -85,15 +85,15 @@ UC 04.02.01
   </tr>
   <tr>
     <td>User Stories Addressed</td>
-    <td><ol>
-  <li>US 01.01.01</li>
-    </ol> </td>
+    <td>
+  US 01.01.01
+     </td>
   </tr>
  <tr>
     <td>Online/Offline behavior</td>
-    <td><ol>
-  <li>Offline and online capabilities available. User will be able to see his/her filtered habit history</li>
-    </ol> </td>
+    <td>
+ Offline and online capabilities available. User will be able to see his/her filtered habit history</li>
+     </td>
   </tr>
 
 </table>
@@ -138,15 +138,15 @@ UC 04.03.01
   </tr>
  <tr>
     <td>User Stories Addressed</td>
-    <td><ol>
-  <li>US 01.01.01</li>
-    </ol> </td>
+    <td>
+  US 01.01.01</li>
+     </td>
   </tr>
  <tr>
     <td>Online/Offline behaviour</td>
-    <td><ol>
-  <li>Offline and online capabilities available.</li>
-    </ol> </td>
+    <td>
+  Offline and online capabilities available.</li>
+    </td>
   </tr>
 
 </table>
