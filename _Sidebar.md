@@ -7,9 +7,9 @@
 Requirement Specs
 * [Habit Types](https://github.com/CMPUT301F17T14/gitrekt/wiki/HabitTypes)
 * [Habit Events](https://github.com/CMPUT301F17T14/gitrekt/wiki/HabitEvents)
-* [Following & Sharing](https://github.com/CMPUT301F17T14/gitrekt/wiki/Following-&-Sharing)
 * [Profile](https://github.com/CMPUT301F17T14/gitrekt/wiki/Profile)
 * [HabitHistory](https://github.com/CMPUT301F17T14/gitrekt/wiki/Habit-History)
+* [Following & Sharing](https://github.com/CMPUT301F17T14/gitrekt/wiki/Following-&-Sharing)
 * [Geolocation and Maps](https://github.com/CMPUT301F17T14/gitrekt/wiki/Geolocation-and-Maps)
 
 Mockup & Storyboard
