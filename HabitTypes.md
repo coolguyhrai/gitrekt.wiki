@@ -79,6 +79,12 @@ UC 01.02.01
   <li>App displays the habit details</li>
     </ol> </td>
   </tr>
+  <td>User Stories Addressed</td>
+    <td><ul>
+  <li>US 01.03.01</li>
+  <li>US 01.08.01</li>
+    </ul> </td>
+  </tr>
 </table>
 
 UC 01.03.01
@@ -115,6 +121,11 @@ UC 01.03.01
   <li>App displays the habit details</li>
   <li>User selects the detail to be changed</li>
     </ol> </td>
+  </tr>
+  <td>User Stories Addressed</td>
+    <td><ul>
+  <li>US 01.04.01</li>
+    </ul></td>
   </tr>
 </table>
 
@@ -154,6 +165,11 @@ UC 01.04.01
   <li>User selects Delete Habit button</li>
     </ol> </td>
   </tr>
+  <td>User Stories Addressed</td>
+    <td><ul>
+  <li>US 01.05.01</li>
+    </ul></td>
+  </tr>
 </table>
 
 
@@ -189,6 +205,11 @@ UC 01.05.01
   <li>User logs into the app</li>
   <li>User views the habit events for the day on the main screen</li>
     </ol></td>
+  </tr>
+  <td>User Stories Addressed</td>
+    <td><ul>
+  <li>US 01.07.01</li>
+    </ul></td>
   </tr>
 </table>
 
