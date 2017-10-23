@@ -144,6 +144,7 @@ UC 05.03.01
 <td>User Stories Addressed</td>
  <td> US 05.03.01 </td>
   </tr>
+<tr>
 <td>Online/Offline Behaviour</td>
 <td> Strictly Online Capability. Cannot browse friends activity without being online. </td>
 </tr>
