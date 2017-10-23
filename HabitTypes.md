@@ -35,6 +35,14 @@ UC 01.01.01
   <li>User selects Create Habit button</li>
     </ol> </td>
   </tr>
+  <tr>
+    <td>User Stories Addressed</td>
+    <td><ul>
+  <li>US 01.01.01</li>
+  <li>US 01.02.01</li>
+  <li>US 01.06.01</li>
+    </ul> </td>
+  </tr>
 </table>
 
 UC 01.02.01
