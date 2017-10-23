@@ -43,6 +43,9 @@ UC 01.01.01
   <li>US 01.06.01</li>
     </ul> </td>
   </tr>
+<td>Online/Offline Behaviour</td>
+<td> Strictly Online Capability. Cannot create habit type offline. </td>
+</tr>
 </table>
 
 UC 01.02.01
@@ -85,6 +88,9 @@ UC 01.02.01
   <li>US 01.08.01</li>
     </ul> </td>
   </tr>
+<td>Online/Offline Behaviour</td>
+<td> Strictly Online Capability. Cannot view habit type offline. </td>
+</tr>
 </table>
 
 UC 01.03.01
@@ -127,6 +133,9 @@ UC 01.03.01
   <li>US 01.04.01</li>
     </ul></td>
   </tr>
+<td>Online/Offline Behaviour</td>
+<td> Strictly Online Capability. Cannot edit habit type offline. </td>
+</tr>
 </table>
 
 
@@ -170,6 +179,9 @@ UC 01.04.01
   <li>US 01.05.01</li>
     </ul></td>
   </tr>
+<td>Online/Offline Behaviour</td>
+<td> Strictly Online Capability. Cannot delete habit type offline. </td>
+</tr>
 </table>
 
 
@@ -209,8 +221,12 @@ UC 01.05.01
   <td>User Stories Addressed</td>
     <td><ul>
   <li>US 01.07.01</li>
+  <li>US 07.01.01</li>
     </ul></td>
   </tr>
+<td>Online/Offline Behaviour</td>
+<td> Online and Offline Capability. Can view habit events for the current day offline. </td>
+</tr>
 </table>
 
 
