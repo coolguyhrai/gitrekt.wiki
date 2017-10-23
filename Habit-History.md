@@ -87,6 +87,23 @@ UC 04.02.01
   <li>App displays a filtered history of habit events based on the user’s search in reverse chronological order.</li>
     </ol> </td>
   </tr>
+  <tr>
+    <td>User Stories Addressed</td>
+    <td><ol>
+  <li>User logs into the app</li>
+  <li>User selects history button</li>
+  <li>App displays a history of habit events in reverse chronological order.</li>
+    </ol> </td>
+  </tr>
+ <tr>
+    <td>User Stories Addressed</td>
+    <td><ol>
+  <li>User logs into the app</li>
+  <li>User selects history button</li>
+  <li>App displays a history of habit events in reverse chronological order.</li>
+    </ol> </td>
+  </tr>
+
 </table>
 
 
@@ -127,6 +144,23 @@ UC 04.03.01
   <li>App displays a filtered history of habit events whose comment text contains the users search. </li>
     </ol> </td>
   </tr>
+ <tr>
+    <td>User Stories Addressed</td>
+    <td><ol>
+  <li>User logs into the app</li>
+  <li>User selects history button</li>
+  <li>App displays a history of habit events in reverse chronological order.</li>
+    </ol> </td>
+  </tr>
+ <tr>
+    <td>User Stories Addressed</td>
+    <td><ol>
+  <li>User logs into the app</li>
+  <li>User selects history button</li>
+  <li>App displays a history of habit events in reverse chronological order.</li>
+    </ol> </td>
+  </tr>
+
 </table>
 
 
