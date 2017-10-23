@@ -55,6 +55,10 @@
     <li> User can select the login button again</li>
     </ol></td>
   </tr>
+  <tr>
+  <td> User Stories Addressed </td>
+  <td> US 03.01.01 </td>
+  </tr>
 </table>
 <br>
 
@@ -92,6 +96,8 @@
   <li>User is successfully logged out of account/application </li>
     </ol></td>
   </tr>
+  <td> User Stories Addressed </td>
+  <td> US 03.01.01 </td>
 </table>
 <br>
 
