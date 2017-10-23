@@ -45,6 +45,7 @@ UC 02.01.01
   <li>US 07.01.01</li>
     </ul></td>
   </tr>
+<tr>
 <td>Online/Offline Behaviour</td>
 <td> Online and Offline Capability. Can add habit events for the current day offline. </td>
 </tr>
@@ -90,6 +91,7 @@ UC 02.02.01
   <li>US 07.01.01</li>
     </ul></td>
   </tr>
+<tr>
 <td>Online/Offline Behaviour</td>
 <td> Online and Offline Capability. Can view habit event details. </td>
 </tr>
@@ -137,6 +139,7 @@ UC 02.03.01
   <li>US 07.01.01</li>
     </ul></td>
   </tr>
+<tr>
 <td>Online/Offline Behaviour</td>
 <td> Online and Offline Capability. Can edit habit event details for the current day offline. </td>
 </tr>
@@ -184,6 +187,7 @@ UC 02.04.01
   <li>US 07.01.01</li>
     </ul></td>
   </tr>
+<tr>
 <td>Online/Offline Behaviour</td>
 <td> Online and Offline Capability. Can delete habit events for the current day offline. </td>
 </tr>
