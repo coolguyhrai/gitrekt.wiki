@@ -33,6 +33,18 @@ UC 06.01.01
   <li>User selects "yes" when asked if they want to add location to their habit event</li>
     </ol> </td>
   </tr>
+ <tr>
+    <td>User Stories Addressed</td>
+    <td><ol>
+  <li>US 02.01.01</li>
+    </ol> </td>
+  </tr>
+ <tr>
+    <td>Online/Offline behaviour</td>
+    <td><ol>
+  <li>Offline capabilities not available.</li>
+    </ol> </td>
+  </tr>
 </table>
 
 
@@ -70,6 +82,18 @@ UC 06.02.01
   <li>User selects social button</li>
   <li>User selects the map button</li>
   <li>App displays the locations of habit events on a map </li>
+    </ol> </td>
+  </tr>
+ <tr>
+    <td>User Stories Addressed</td>
+    <td><ol>
+  <li>US 02.01.01</li>
+    </ol> </td>
+  </tr>
+ <tr>
+    <td>Online/Offline behaviour</td>
+    <td><ol>
+  <li>Offline capabilities not available.</li>
     </ol> </td>
   </tr>
 </table>
@@ -110,6 +134,18 @@ UC 06.03.01
   <li>User selects Friends button</li>
   <li>User selects on the map icon</li>
   <li>App displays a map of their friends recent habit events. </li>
+    </ol> </td>
+  </tr>
+ <tr>
+    <td>User Stories Addressed</td>
+    <td><ol>
+  <li>US 05.03.01</li>
+    </ol> </td>
+  </tr>
+ <tr>
+    <td>Online/Offline behaviour</td>
+    <td><ol>
+  <li>Offline capabilities not available.</li>
     </ol> </td>
   </tr>
 </table>
@@ -159,6 +195,19 @@ UC 06.04.01
   <li>User selects "Map" button</li>
   <li>User selects event of one of their friends</li>
   <li>User selects highlight event after selecting on friends habit event</li>
+    </ol> </td>
+  </tr>
+ <tr>
+    <td>User Stories Addressed</td>
+    <td><ol>
+  <li>US 05.03.01</li>
+  <li>US 02.01.01</li>
+    </ol> </td>
+  </tr>
+ <tr>
+    <td>Online/Offline behaviour</td>
+    <td><ol>
+  <li>Offline capabilities not available.</li>
     </ol> </td>
   </tr>
 </table>
