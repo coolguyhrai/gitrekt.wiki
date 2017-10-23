@@ -47,6 +47,9 @@ UC 05.01.01
 <td>User Stories Addressed</td>
  <td> US 05.01.01 </td>
   </tr>
+<td>Online/Offline Behaviour</td>
+<td> Strictly Online Capability. Cannot search for another User to request a follow without being online. </td>
+</tr>
 </table>
 UC 05.02.01
 
@@ -88,6 +91,9 @@ UC 05.02.01
 <td>User Stories Addressed</td>
  <td> US 05.02.01 </td>
   </tr>
+<td>Online/Offline Behaviour</td>
+<td> Strictly Online Capability. Cannot accept another User's follow request without being online. </td>
+</tr>
 </table>
 <br>
 <br>
@@ -138,4 +144,7 @@ UC 05.03.01
 <td>User Stories Addressed</td>
  <td> US 05.03.01 </td>
   </tr>
+<td>Online/Offline Behaviour</td>
+<td> Strictly Online Capability. Cannot browse friends activity without being online. </td>
+</tr>
 </table>
