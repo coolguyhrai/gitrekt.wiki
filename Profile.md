@@ -59,7 +59,7 @@
 <br>
 
 <table>
-  <th>UC 03.03.01</th>
+  <th>UC 03.02.01</th>
   <tr>
     <th>Use case name</th>
     <th> LogoutOfUserProfile </th>
