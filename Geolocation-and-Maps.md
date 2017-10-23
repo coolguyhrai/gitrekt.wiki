@@ -41,9 +41,9 @@ UC 06.01.01
   </tr>
  <tr>
     <td>Online/Offline behaviour</td>
-    <td><ol>
-  <li>Offline capabilities not available.</li>
-    </ol> </td>
+    <td>
+Offline capabilities not available.
+     </td>
   </tr>
 </table>
 
@@ -92,9 +92,9 @@ UC 06.02.01
   </tr>
  <tr>
     <td>Online/Offline behaviour</td>
-    <td><ol>
-  <li>Offline capabilities not available.</li>
-    </ol> </td>
+    <td>
+  Offline capabilities not available.
+     </td>
   </tr>
 </table>
 
@@ -138,15 +138,15 @@ UC 06.03.01
   </tr>
  <tr>
     <td>User Stories Addressed</td>
-    <td><ol>
-  <li>US 05.03.01</li>
-    </ol> </td>
+    <td>
+  US 05.03.01</li>
+     </td>
   </tr>
  <tr>
     <td>Online/Offline behaviour</td>
-    <td><ol>
-  <li>Offline capabilities not available.</li>
-    </ol> </td>
+    <td>
+ Offline capabilities not available.</li>
+     </td>
   </tr>
 </table>
 
@@ -206,9 +206,9 @@ UC 06.04.01
   </tr>
  <tr>
     <td>Online/Offline behaviour</td>
-    <td><ol>
-  <li>Offline capabilities not available.</li>
-    </ol> </td>
+    <td>
+  Offline capabilities not available.</li>
+    </td>
   </tr>
 </table>
 
