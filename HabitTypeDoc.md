@@ -1,4 +1,5 @@
-#HabitType Documentation
+# HabitType Documentation
+
 HabitType is custom object for the application. 
 An entity of this type is created when a user creates a habit. It can have a title, a reason, a start date, a plan and a status indicator.
 The plan is represented is represented by a list of max 7 integer values, where each value may represent the time in 24-hour clock for the habit for that day. A day can be added or removed from the list.
