@@ -27,5 +27,4 @@ License
 
 UML 
 * Class Diagrams
-* <a href="https://github.com/CMPUT301F17T14/gitrekt/blob/master/doc/UML_Diagram.xml"> Project part 3 UML
-* <a href="https://github.com/CMPUT301F17T14/gitrekt/blob/master/doc/UML_Diagram.png"> UML.png
+* <a href="https://github.com/CMPUT301F17T14/gitrekt/blob/master/doc/UML_Diagram.xml"> Project UML
