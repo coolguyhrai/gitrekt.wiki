@@ -28,3 +28,4 @@ License
 UML 
 * Class Diagrams
 * <a href="https://github.com/CMPUT301F17T14/gitrekt/blob/master/doc/UML_Diagram.xml"> Project UML
+[Project p4 UML](https://github.com/CMPUT301F17T14/gitrekt/wiki/Projectp4uml)
