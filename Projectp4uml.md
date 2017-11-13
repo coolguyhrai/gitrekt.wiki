@@ -1,1 +1,1 @@
-![](gitrekt/doc/UML_Diagram.xml)
+![](gitrekt/doc/UML_Diagram.png)
