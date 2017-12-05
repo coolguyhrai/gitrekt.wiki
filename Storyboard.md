@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F17T14/gitrekt/blob/master/doc/Habitrack%20-%20StoryBoard%201.2.png)
+![](https://github.com/CMPUT301F17T14/gitrekt/blob/master/doc/Habitrack%20-%20StoryBoardFinal.png)
