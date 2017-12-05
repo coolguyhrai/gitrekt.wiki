@@ -24,6 +24,7 @@ Glossary
 
 License
 * [MIT License](https://github.com/CMPUT301F17T14/gitrekt/blob/master/LICENSE)
+* [JEST License](https://github.com/earthiverse/lonelyTwitter/wiki)
 
 UML 
 * Class Diagrams
