@@ -30,3 +30,6 @@ UML
 * Class Diagrams
 * <a href="https://github.com/CMPUT301F17T14/gitrekt/blob/master/doc/UML_Diagram.xml"> Project UML
 * [Project UML](https://github.com/CMPUT301F17T14/gitrekt/wiki/Projectp4uml)
+
+Video 
+* [Demo](https://github.com/CMPUT301F17T14/gitrekt/wiki/Video-Demo) 
